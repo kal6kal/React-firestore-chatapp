@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6b73ff, #000dff); /* page background gradient */
+  color: #fff;
+}
+
+/* Header with blue background */
+header {
+  width: 100%;
+  background-color: #1e90ff; /* Dodger Blue header */
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* App title in header */
+header h2 {
+  margin: 0;
+  color: #fff; /* white text for contrast */
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Navbar inside header */
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #ffd700; /* gold hover effect */
+}
+
+/* Centered content for Main/Login pages */
+.App {
+  height: calc(100vh - 70px); /* leave space for header */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Content card */
+.App > div {
+  background: rgba(255,255,255,0.1); /* frosted glass look */
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.App > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* Headings */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #ffd700; /* gold button */
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #ffc107; /* lighter gold on hover */
+  transform: scale(1.05);
+}
+
+/* User photo styling */
+img.user-photo {
+  border-radius: 50%;
+  margin-top: 10px;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
